@@ -1,0 +1,6 @@
+# local credentials and per-machine state — never commit
+secrets.h
+plan.json
+ring_settings.json
+__pycache__/
+*.pyc
